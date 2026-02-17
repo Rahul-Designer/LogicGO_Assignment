@@ -1,0 +1,87 @@
+{
+  "project_info": {
+    "project_number": "582856780603",
+    "firebase_url": "https://fir-tutorial-17777-default-rtdb.firebaseio.com",
+    "project_id": "fir-tutorial-17777",
+    "storage_bucket": "fir-tutorial-17777.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582856780603:android:fa539f374d4c5f6f44e51e",
+        "android_client_info": {
+          "package_name": "com.company.firebasepushnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK8bFKYxTng0g7aRG2LJ-NV_8D0xLCwUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582856780603:android:dd31143aeb00283f44e51e",
+        "android_client_info": {
+          "package_name": "com.company.logicgo_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK8bFKYxTng0g7aRG2LJ-NV_8D0xLCwUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582856780603:android:82b8577c3f5450fc44e51e",
+        "android_client_info": {
+          "package_name": "com.company.physicswallah_assignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK8bFKYxTng0g7aRG2LJ-NV_8D0xLCwUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582856780603:android:c538daf20580c37a44e51e",
+        "android_client_info": {
+          "package_name": "com.example.firebasetutorial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK8bFKYxTng0g7aRG2LJ-NV_8D0xLCwUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
